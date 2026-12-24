@@ -1,0 +1,15 @@
+{
+  "name": "Quest map",
+  "short_name": "Quest map",
+  "description": "Day-to-day tasks as quests on a map of Victoria",
+  "lang": "en-AU",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#170f24",
+  "theme_color": "#170f24",
+  "icons": [
+    {"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
